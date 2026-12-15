@@ -1,24 +1,103 @@
-﻿body {
-    padding-top: 50px;
-    padding-bottom: 20px;
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    margin: 0;
+    color: #222;
+    line-height: 1.5;
 }
 
-/* Set padding to keep content from hitting the edges */
+.navbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 0.5rem 1.5rem;
+    background: #222;
+    color: #fff;
+}
+
+.navbar a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.navbar-brand {
+    font-weight: 600;
+}
+
+.nav {
+    display: flex;
+    gap: 1rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar-right,
+#logoutForm {
+    margin: 0 0 0 auto;
+}
+
 .body-content {
-    padding-left: 15px;
-    padding-right: 15px;
+    padding: 0 1.5rem;
 }
 
-/* Override the default bootstrap behavior where horizontal description lists 
-   will truncate terms that are too long to fit in the left column 
-*/
-.dl-horizontal dt {
-    white-space: normal;
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
 }
 
-/* Set width on the form input elements since they're 100% wide by default */
+.col-md-8 {
+    flex: 2 1 20rem;
+}
+
+.col-md-4 {
+    flex: 1 1 15rem;
+}
+
+.form-group {
+    margin-bottom: 0.75rem;
+}
+
+.control-label {
+    display: block;
+}
+
 input,
 select,
 textarea {
     max-width: 280px;
+}
+
+.form-control {
+    width: 100%;
+    padding: 0.3rem;
+}
+
+.btn {
+    padding: 0.35rem 0.9rem;
+    cursor: pointer;
+}
+
+.btn-link {
+    background: none;
+    border: none;
+    color: #06c;
+}
+
+.text-danger,
+.validation-summary-errors {
+    color: #a00;
+}
+
+.text-success {
+    color: #060;
+}
+
+.text-info {
+    color: #046;
+}
+
+.dl-horizontal dt {
+    font-weight: 600;
 }

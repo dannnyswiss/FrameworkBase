@@ -1,10 +1,10 @@
-﻿using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
 
 namespace Base.Classes
 {
 
-    [Table("Customer")]
+    [Table("Customers")]
     public class CustomerReference
     {
         [Key]

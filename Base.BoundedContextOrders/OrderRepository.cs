@@ -1,4 +1,4 @@
-﻿using Base.Classes;
+using Base.Classes;
 using System;
 using System.Data.Entity;
 using System.Linq;
@@ -30,7 +30,7 @@ namespace Base.BoundedContextOrders
         public Order Find(int id)
         {
             //return context.People.Find(id);
-            return new Order();
+            return context.Orders.Find(id);
         }
 
         public void InsertGraph(Order order)

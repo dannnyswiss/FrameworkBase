@@ -1,4 +1,4 @@
-﻿using Base.Classes;
+using Base.Classes;
 using System;
 using System.Collections.Generic;
 using System.Data.Entity;
@@ -16,7 +16,7 @@ namespace Base.Data
             foreach (var entry in context.ChangeTracker.Entries<IObjectWithState>())
             {
                 IObjectWithState stateInfo = entry.Entity;
-                entry.State = StateHelpers.ConverState(stateInfo.State);
+                entry.State = StateHelpers.ConvertState(stateInfo.State);
             }
         }
     }
