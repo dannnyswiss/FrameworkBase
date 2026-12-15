@@ -1,4 +1,4 @@
-﻿using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
 
 namespace Base.Classes
@@ -19,9 +19,9 @@ namespace Base.Classes
         public string Country { get; set; }
         [StringLength(50)]
         public string PostalCode { get; set; }
-        [StringLength(50)]
+        
         public Customer Customer { get; set; }
-        [StringLength(50)]
+        
         public int CustomerId { get; set; }
         [NotMapped]
         public ObjectState State { get; set; }

@@ -1,4 +1,4 @@
-﻿using Base.Classes;
+using Base.Classes;
 using Base.Data;
 using System;
 using System.Data.Entity;
@@ -36,7 +36,7 @@ namespace Base.BoundedContextCustomers
         public Customer Find(int id)
         {
             //return context.People.Find(id);
-            return new Customer();
+            return _context.Customers.Find(id);
         }
 
         public void InsertGraph(Customer customer)

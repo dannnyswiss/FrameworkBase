@@ -1,10 +1,10 @@
-﻿using System.Data.Entity;
+using System.Data.Entity;
 
 namespace Base.Classes
 {
     public class StateHelpers
     {
-        public static EntityState ConverState(ObjectState state)
+        public static EntityState ConvertState(ObjectState state)
         {
             switch (state)
             {

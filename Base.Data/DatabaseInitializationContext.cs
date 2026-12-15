@@ -1,4 +1,4 @@
-﻿using Base.Classes;
+using Base.Classes;
 using Base.DataMappings;
 using System.Data.Entity;
 
@@ -6,6 +6,8 @@ namespace Base.Data
 {
     public class DatabaseInitializationContext : DbContext
     {
+        public DatabaseInitializationContext() : base("name=DefaultConnection") { }
+
         public DbSet<Customer> Customers { get; set; }
         public DbSet<Employee> Employees { get; set; }
         public DbSet<SalaryHistory> SalaryHistories { get; set; }
